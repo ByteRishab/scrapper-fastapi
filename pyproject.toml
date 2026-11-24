@@ -1,0 +1,28 @@
+[project]
+name = "scrapper-fastapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "byterishab", email = "rishabsonak@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+    "selenium>=4.54.0",
+    "webdriver-manager>=4.1.2",
+]
+
+[project.scripts]
+scrapper-fastapi = "scrapper_fastapi:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
