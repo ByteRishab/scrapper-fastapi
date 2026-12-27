@@ -1,0 +1,2578 @@
+{
+  "noOfJobs": 1467,
+  "clusters": {
+    "salaryRange": [
+      {
+        "id": "3to6",
+        "count": 389,
+        "label": "3-6 Lakhs"
+      },
+      {
+        "id": "6to10",
+        "count": 743,
+        "label": "6-10 Lakhs"
+      },
+      {
+        "id": "10to15",
+        "count": 715,
+        "label": "10-15 Lakhs"
+      },
+      {
+        "id": "15to25",
+        "count": 522,
+        "label": "15-25 Lakhs"
+      },
+      {
+        "id": "25to50",
+        "count": 321,
+        "label": "25-50 Lakhs"
+      },
+      {
+        "id": "50to75",
+        "count": 24,
+        "label": "50-75 Lakhs"
+      },
+      {
+        "id": "75to100",
+        "count": 1,
+        "label": "75-100 Lakhs"
+      },
+      {
+        "id": "0to3",
+        "count": 89,
+        "label": "0-3 Lakhs"
+      }
+    ],
+    "promotedJobs": [
+      {
+        "id": "011226015738"
+      }
+    ],
+    "wfhType": [
+      {
+        "id": "0",
+        "count": 1310,
+        "label": "Work from office"
+      },
+      {
+        "id": "3",
+        "count": 135,
+        "label": "Hybrid"
+      },
+      {
+        "id": "2",
+        "count": 22,
+        "label": "Remote"
+      }
+    ],
+    "topGroupId": [
+      {
+        "id": "233334",
+        "count": 28,
+        "label": "Coforge"
+      },
+      {
+        "id": "371408",
+        "count": 23,
+        "label": "Rockwell Automation"
+      },
+      {
+        "id": "3191404",
+        "count": 21,
+        "label": "Fractal Analytics"
+      },
+      {
+        "id": "243080",
+        "count": 17,
+        "label": "EY"
+      },
+      {
+        "id": "12466",
+        "count": 14,
+        "label": "Hexaware Technologies"
+      },
+      {
+        "id": "219806",
+        "count": 14,
+        "label": "Birlasoft"
+      },
+      {
+        "id": "13832",
+        "count": 13,
+        "label": "Infosys"
+      },
+      {
+        "id": "1931748",
+        "count": 13,
+        "label": "Sopra Steria"
+      },
+      {
+        "id": "194354",
+        "count": 12,
+        "label": "HCLTech"
+      },
+      {
+        "id": "4847169",
+        "count": 12,
+        "label": "Optum"
+      },
+      {
+        "id": "4660",
+        "count": 10,
+        "label": "Cadence"
+      },
+      {
+        "id": "26078",
+        "count": 8,
+        "label": "AtkinsRéalis"
+      },
+      {
+        "id": "42932",
+        "count": 8,
+        "label": "Genpact"
+      },
+      {
+        "id": "1288",
+        "count": 6,
+        "label": "Capgemini"
+      },
+      {
+        "id": "30928",
+        "count": 6,
+        "label": "Ericsson"
+      }
+    ],
+    "employement": [
+      {
+        "id": "1",
+        "count": 1230,
+        "label": "Company Jobs"
+      },
+      {
+        "id": "2",
+        "count": 237,
+        "label": "Consultant Jobs"
+      }
+    ],
+    "featuredCompanies": [
+      {
+        "id": "29679",
+        "count": 4,
+        "label": "Fiserv",
+        "url": "/fiserv-jobs-careers-27654?keyword=Data+Analyst&location=Noida&src=fcc&experience=8&companyId=29679"
+      },
+      {
+        "id": "6762",
+        "count": 5,
+        "label": "Conduent",
+        "url": "/conduent-jobs-careers-6762?keyword=Data+Analyst&location=Noida&src=fcc&experience=8&companyId=6762"
+      }
+    ],
+    "business_size": [
+      {
+        "id": "213",
+        "count": 342,
+        "label": "Foreign MNC"
+      },
+      {
+        "id": "211",
+        "count": 248,
+        "label": "Corporate"
+      },
+      {
+        "id": "217",
+        "count": 152,
+        "label": "Indian MNC"
+      },
+      {
+        "id": "62",
+        "count": 79,
+        "label": "Startup"
+      },
+      {
+        "id": "215",
+        "count": 2,
+        "label": "Govt/PSU"
+      },
+      {
+        "id": "63",
+        "count": 1,
+        "label": "Others"
+      }
+    ],
+    "citiesGid": [
+      {
+        "id": "220",
+        "count": 1385,
+        "label": "Noida"
+      },
+      {
+        "id": "6",
+        "count": 25,
+        "label": "New Delhi"
+      },
+      {
+        "id": "350",
+        "count": 98,
+        "label": "Greater Noida"
+      },
+      {
+        "id": "72",
+        "count": 3,
+        "label": "Faridabad"
+      },
+      {
+        "id": "213",
+        "count": 6,
+        "label": "Ghaziabad"
+      },
+      {
+        "id": "9508",
+        "count": 1467,
+        "label": "Delhi / NCR"
+      },
+      {
+        "id": "97",
+        "count": 124,
+        "label": "Bengaluru"
+      },
+      {
+        "id": "73",
+        "count": 106,
+        "label": "Gurugram"
+      },
+      {
+        "id": "17",
+        "count": 96,
+        "label": "Hyderabad"
+      },
+      {
+        "id": "139",
+        "count": 93,
+        "label": "Pune"
+      },
+      {
+        "id": "183",
+        "count": 48,
+        "label": "Chennai"
+      },
+      {
+        "id": "9509",
+        "count": 23,
+        "label": "Mumbai (All Areas)"
+      },
+      {
+        "id": "134",
+        "count": 14,
+        "label": "Mumbai"
+      },
+      {
+        "id": "232",
+        "count": 10,
+        "label": "Kolkata"
+      },
+      {
+        "id": "125",
+        "count": 5,
+        "label": "Indore"
+      },
+      {
+        "id": "216",
+        "count": 3,
+        "label": "Lucknow"
+      },
+      {
+        "id": "219",
+        "count": 2,
+        "label": "Moradabad"
+      },
+      {
+        "id": "6108",
+        "count": 2,
+        "label": "Bangalore Rural"
+      },
+      {
+        "id": "6119",
+        "count": 2,
+        "label": "Pallavaram"
+      },
+      {
+        "id": "120",
+        "count": 1,
+        "label": "Thiruvananthapuram"
+      },
+      {
+        "id": "126",
+        "count": 1,
+        "label": "Jabalpur"
+      },
+      {
+        "id": "138",
+        "count": 1,
+        "label": "Navi Mumbai"
+      },
+      {
+        "id": "155",
+        "count": 1,
+        "label": "Bhubaneswar"
+      },
+      {
+        "id": "167",
+        "count": 1,
+        "label": "Mohali"
+      },
+      {
+        "id": "173",
+        "count": 1,
+        "label": "Jaipur"
+      }
+    ],
+    "functionalAreaGid": [
+      {
+        "id": "5",
+        "count": 913,
+        "label": "Engineering - Software & QA"
+      },
+      {
+        "id": "3",
+        "count": 176,
+        "label": "Data Science & Analytics"
+      },
+      {
+        "id": "19",
+        "count": 71,
+        "label": "Consulting"
+      },
+      {
+        "id": "8",
+        "count": 54,
+        "label": "IT & Information Security"
+      },
+      {
+        "id": "4",
+        "count": 43,
+        "label": "Engineering - Hardware & Networks"
+      },
+      {
+        "id": "6",
+        "count": 28,
+        "label": "Finance & Accounting"
+      },
+      {
+        "id": "14",
+        "count": 27,
+        "label": "Sales & Business Development"
+      },
+      {
+        "id": "2",
+        "count": 21,
+        "label": "Customer Success, Service & Operations"
+      },
+      {
+        "id": "37",
+        "count": 15,
+        "label": "Other"
+      },
+      {
+        "id": "1",
+        "count": 13,
+        "label": "BFSI, Investments & Trading"
+      },
+      {
+        "id": "9",
+        "count": 13,
+        "label": "Marketing & Communication"
+      },
+      {
+        "id": "12",
+        "count": 12,
+        "label": "Project & Program Management"
+      },
+      {
+        "id": "10",
+        "count": 10,
+        "label": "Product Management"
+      },
+      {
+        "id": "36",
+        "count": 10,
+        "label": "Teaching & Training"
+      },
+      {
+        "id": "11",
+        "count": 9,
+        "label": "Production, Manufacturing & Engineering"
+      }
+    ],
+    "ugCourseGid": [
+      {
+        "id": "2",
+        "count": 5,
+        "label": "B.A - Bachelor of Arts"
+      },
+      {
+        "id": "9502",
+        "count": 1174,
+        "label": "Any Graduate"
+      },
+      {
+        "id": "12",
+        "count": 259,
+        "label": "B.Tech / B.E."
+      },
+      {
+        "id": "4",
+        "count": 35,
+        "label": "B.C.A."
+      },
+      {
+        "id": "11",
+        "count": 35,
+        "label": "B.Sc"
+      },
+      {
+        "id": "9501",
+        "count": 13,
+        "label": "Graduation Not Required"
+      },
+      {
+        "id": "6",
+        "count": 9,
+        "label": "B.Com"
+      },
+      {
+        "id": "15",
+        "count": 8,
+        "label": "Diploma"
+      },
+      {
+        "id": "5",
+        "count": 6,
+        "label": "B.B.A. / B.M.S."
+      },
+      {
+        "id": "3",
+        "count": 1,
+        "label": "B.Arch"
+      },
+      {
+        "id": "7",
+        "count": 1,
+        "label": "B.Ed"
+      },
+      {
+        "id": "66",
+        "count": 1,
+        "label": "Bachelor of Journalism and Mass Communication"
+      }
+    ],
+    "glbl_RoleCat": [
+      {
+        "id": "1028",
+        "count": 622,
+        "label": "Software Development"
+      },
+      {
+        "id": "1027",
+        "count": 136,
+        "label": "Quality Assurance and Testing"
+      },
+      {
+        "id": "1025",
+        "count": 105,
+        "label": "DBA / Data warehousing"
+      },
+      {
+        "id": "1019",
+        "count": 83,
+        "label": "Data Science & Machine Learning"
+      },
+      {
+        "id": "1018",
+        "count": 75,
+        "label": "Business Intelligence & Analytics"
+      },
+      {
+        "id": "1082",
+        "count": 58,
+        "label": "IT Consulting"
+      },
+      {
+        "id": "1026",
+        "count": 50,
+        "label": "DevOps"
+      },
+      {
+        "id": "1021",
+        "count": 23,
+        "label": "Hardware"
+      },
+      {
+        "id": "1022",
+        "count": 19,
+        "label": "IT Network"
+      },
+      {
+        "id": "1020",
+        "count": 18,
+        "label": "Data Science & Analytics - Other"
+      }
+    ],
+    "pgCourseGid": [
+      {
+        "id": "9511",
+        "count": 924,
+        "label": "Any Postgraduate"
+      },
+      {
+        "id": "12",
+        "count": 59,
+        "label": "M.Tech"
+      },
+      {
+        "id": "14",
+        "count": 59,
+        "label": "MCA"
+      },
+      {
+        "id": "13",
+        "count": 28,
+        "label": "MBA/PGDM"
+      },
+      {
+        "id": "9510",
+        "count": 17,
+        "label": "Post Graduation Not Required"
+      },
+      {
+        "id": "5",
+        "count": 12,
+        "label": "LLM"
+      },
+      {
+        "id": "11",
+        "count": 12,
+        "label": "MS/M.Sc(Science)"
+      },
+      {
+        "id": "1",
+        "count": 8,
+        "label": "CA"
+      },
+      {
+        "id": "16",
+        "count": 4,
+        "label": "PG Diploma"
+      },
+      {
+        "id": "8",
+        "count": 2,
+        "label": "M.Com"
+      },
+      {
+        "id": "3",
+        "count": 1,
+        "label": "ICWA (CMA)"
+      }
+    ],
+    "industryTypeGid": [
+      {
+        "id": "119",
+        "count": 15,
+        "label": "Accounting / Auditing"
+      },
+      {
+        "id": "112",
+        "count": 8,
+        "label": "Banking"
+      },
+      {
+        "id": "113",
+        "count": 40,
+        "label": "Financial Services"
+      },
+      {
+        "id": "114",
+        "count": 10,
+        "label": "FinTech / Payments"
+      },
+      {
+        "id": "109",
+        "count": 873,
+        "label": "IT Services & Consulting"
+      },
+      {
+        "id": "127",
+        "count": 62,
+        "label": "Recruitment / Staffing"
+      },
+      {
+        "id": "126",
+        "count": 57,
+        "label": "Management Consulting"
+      },
+      {
+        "id": "101",
+        "count": 51,
+        "label": "Analytics / KPO / Research"
+      },
+      {
+        "id": "110",
+        "count": 44,
+        "label": "Software Product"
+      },
+      {
+        "id": "102",
+        "count": 37,
+        "label": "BPM / BPO"
+      },
+      {
+        "id": "133",
+        "count": 33,
+        "label": "Education / Training"
+      },
+      {
+        "id": "134",
+        "count": 31,
+        "label": "E-Learning / EdTech"
+      },
+      {
+        "id": "164",
+        "count": 20,
+        "label": "Engineering & Construction"
+      },
+      {
+        "id": "103",
+        "count": 18,
+        "label": "Electronic Components / Semiconductors"
+      },
+      {
+        "id": "172",
+        "count": 16,
+        "label": "Advertising & Marketing"
+      }
+    ]
+  },
+  "jobDetails": [
+    {
+      "title": "Data Scientist/Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/8313219.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/8313219.gif",
+      "jobId": "060226502626",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Varaisys",
+      "isSaved": false,
+      "tagsAndSkills": "advanced analytics,Analyst,Statistical modeling,data science,Machine learning,SQL,Python,Analysis",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "3-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 124564496,
+      "jdURL": "/job-listings-data-scientist-analyst-varaisys-pvt-ltd-noida-3-to-8-years-060226502626",
+      "staticUrl": "varaisys-jobs-careers-4190078",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/varaisys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 34,
+        "AggregateRating": "4.0",
+        "Title": "Varaisys Reviews by Employees"
+      },
+      "jobDescription": "<p>Help our clients unlock insights from their data using advanced analytics and machine learning techniques.</p> <div> <span>3+ years in data science</span> <span>Statistical modeling</span> <span>Python proficiency</span> <span>SQL skills</span> </div>  <div> <span></span></div>",
+      "showMultipleApply": false,
+      "groupId": 8313219,
+      "isTopGroup": 0,
+      "createdDate": 1770362804000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "3",
+      "maximumExperience": "8",
+      "applyByTime": "4:56 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=060226502626&logstr=srprestapi",
+      "applyRedirectUrl": "https://www.varaisys.com/careers",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1019",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Fare and Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/3714826.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/3714826.gif",
+      "jobId": "161226029236",
+      "currency": "INR",
+      "footerPlaceholderLabel": "11 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Shipra Travel",
+      "isSaved": false,
+      "tagsAndSkills": "Data analysis,Analysis,Fares,Analytics,Data analytics,Statistics,Data",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "8-13 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "7.5-11 Lacs PA"
+        },
+        {
+          "type": "location",
+          "label": "Noida(Sector 135)"
+        }
+      ],
+      "companyId": 4552766,
+      "jdURL": "/job-listings-fare-and-data-analyst-shipra-travel-noida-8-to-13-years-161226029236",
+      "staticUrl": "shipra-travel-jobs-careers-4552766",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/shipra-travels-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 23,
+        "AggregateRating": "4.8",
+        "Title": "Shipra Travels Reviews by Employees"
+      },
+      "jobDescription": "<p> </p><p><strong>Department:</strong> Pricing & Revenue Management<br /><strong>Designation:</strong> Fare & Data Analyst<br /><strong>Experience:</strong> 5+ Years (preferably in the US travel sector)<br /><strong>Industry:</strong> Travel / Online Travel Agency (OTA) / Airline / Travel Consolidator<br /><strong>Location:</strong> Noida<br /><strong>Employment Type:</strong> Full-time</p><p>About the Role</p><p>We are looking for a commercially driven and analytical <strong>Fare & Data Analyst</strong> with strong experience in the US travel market, particularly in airline pricing, fare analysis, Origin & Destination (O&D) traffic analysis, and revenue optimization.</p><p>The individual will be responsible for studying travel demand across different Origin & Destination city pairs, identifying high-potential and profitable sectors, monitoring competitor pricing, recommending appropriate markups, and developing pricing strategies for both online and offline booking channels.</p><p>The role will play a critical part in determining which routes and sectors the company should promote, what fares should be displayed to customers, how pricing should be optimized across different sales channels, and how promotional deals should be structured to maximize conversion and profitability.</p><p>The ideal candidate should have a strong understanding of the US airline and travel ecosystem and the ability to translate travel data into actionable business and pricing strategies.</p><p>Key Responsibilities</p><p>1. Origin & Destination (O&D) Traffic Analysis</p><ul><li>Analyze traffic, booking trends, search demand, and customer interest across different Origin & Destination city pairs, particularly US-to-India sectors.</li><li>Identify high-demand, emerging, seasonal, and underserved routes.</li><li>Study city-pair performance based on traffic volume, booking conversion, average ticket value, revenue, and profitability.</li><li>Identify which US origin cities and Indian destination cities have the highest commercial potential.</li><li>Analyze connecting versus nonstop route demand and identify opportunities across different airline combinations.</li><li>Recommend priority sectors for marketing campaigns and promotional activities.</li><li>Identify routes with high demand but low conversion and investigate potential pricing or availability issues.</li></ul><p>2. Fare Analysis & Competitive Pricing</p><ul><li>Monitor airline fares across key US domestic and international routes, with a primary focus on US-to-India travel.</li><li>Conduct regular competitor fare benchmarking across OTAs, airline websites, and other relevant distribution channels.</li><li>Analyze fare differences based on airlines, travel dates, advance purchase windows, seasonality, cabin classes, and itinerary combinations.</li><li>Identify opportunities where the company can offer more competitive pricing without compromising profitability.</li><li>Recommend the appropriate selling price to display on the website for different O&D combinations.</li><li>Monitor fare fluctuations and identify opportunities to capitalize on competitive pricing.</li><li>Evaluate fare competitiveness across different booking periods and travel seasons.</li></ul><p>3. Markup & Revenue Management</p><ul><li>Develop and recommend markup strategies for different Origin & Destination city pairs.</li><li>Define appropriate markup structures based on route demand, airline, fare competitiveness, seasonality, and profitability.</li><li>Recommend differentiated markup strategies for:<br /></li><ul><li>Online bookings (website / digital channels).</li><li>Offline bookings (call center / agent-assisted bookings).</li></ul><li>Analyze the impact of different markup levels on conversion rates, revenue, and net profitability.</li><li>Identify sectors where lower markups could generate higher booking volumes and overall contribution.</li><li>Identify profitable segments where higher markups can be sustained without negatively affecting conversion.</li><li>Continuously monitor and optimize markup structures based on actual booking performance.</li><li>Establish pricing guidelines and markup recommendations for different travel segments.</li></ul><p>4. Profitable Sector & Segment Identification</p><ul><li>Identify the most profitable O&D city pairs based on actual booking and revenue data.</li><li>Evaluate profitability by airline, destination, origin city, travel season, cabin class, and booking channel.</li><li>Identify high-volume but low-margin sectors and recommend corrective pricing strategies.</li><li>Identify low-volume but high-margin sectors that may offer opportunities for targeted promotions.</li><li>Analyze customer booking patterns and identify commercially attractive travel segments.</li><li>Recommend where the company should focus its marketing and acquisition budgets based on profitability rather than traffic volume alone.</li></ul><p>5. Deal & Promotion Management</p><ul><li>Identify attractive fares and promotional opportunities across airlines and sectors.</li><li>Work with suppliers, consolidators, and internal teams to identify competitive fare opportunities.</li><li>Develop and maintain a structured Deal Management System to manage promotional fares and sector-specific offers.</li><li>Define deal selection criteria based on fare competitiveness, expected demand, markup potential, and profitability.</li><li>Recommend which deals should be promoted on the website, paid advertising campaigns, email, WhatsApp, and other marketing channels.</li><li>Maintain a regularly updated database of active deals, including:<br /></li><ul><li>Origin and destination city pairs.</li><li>Airline and routing details.</li><li>Applicable travel dates.</li><li>Fare and tax components.</li><li>Selling price and markup.</li><li>Expected profitability.</li><li>Deal validity and booking conditions.</li></ul><li>Monitor deal performance and recommend continuation, modification, or discontinuation.</li></ul><p>6. Data Analysis & Business Intelligence</p><ul><li>Build and maintain regular dashboards and reports covering:<br /></li><ul><li>O&D traffic and booking trends.</li><li>Fare competitiveness.</li><li>Online versus offline booking performance.</li><li>Markup and margin performance.</li><li>Route-wise revenue and profitability.</li><li>Deal performance and conversion.</li><li>Seasonal demand patterns.</li></ul><li>Analyze historical booking data to identify trends and forecast demand.</li><li>Work with internal technology, marketing, operations, and revenue teams to improve pricing decisions.</li><li>Translate complex data into clear commercial recommendations for management.</li><li>Establish a systematic process for monitoring pricing and profitability across key sectors.</li></ul><p>Required Skills & Experience</p><ul><li>36 years of relevant experience in airline pricing, travel data analysis, revenue management, fare analysis, or OTA pricing.</li><li><strong>Mandatory experience working in the US travel market</strong>, preferably with a US-based OTA, travel consolidator, airline, or travel technology company.</li><li>Strong understanding of US-originating international travel, particularly US-to-India routes.</li><li>Good understanding of airline fare structures, fare rules, taxes, surcharges, booking classes, and airline pricing dynamics.</li><li>Experience analyzing Origin & Destination (O&D) traffic and identifying commercially attractive sectors.</li><li>Practical experience in markup management and pricing optimization.</li><li>Understanding of online versus offline travel distribution and call-center booking models.</li><li>Strong analytical and commercial decision-making capabilities.</li><li>Advanced Excel skills, including Pivot Tables, lookup functions, and data analysis.</li><li>Experience with Power BI, Tableau, or similar reporting tools.</li><li>Working knowledge of SQL is preferred.</li><li>Familiarity with GDS platforms such as Amadeus, Sabre, or Travelport is an advantage.</li><li>Ability to work with large datasets and convert insights into actionable business strategies.</li></ul><p>Key Performance Indicators (KPIs)</p><p>The performance of this role will be measured against the following:</p><ol type=\"1\"><li>Improvement in pricing competitiveness across priority O&D sectors.</li><li>Increase in booking conversion through optimized online and offline pricing.</li><li>Improvement in average markup and contribution per booking.</li><li>Identification and growth of profitable Origin & Destination city pairs.</li><li>Improvement in profitability across promoted sectors.</li><li>Number and quality of commercially viable deals identified and launched.</li><li>Deal conversion and profitability performance.</li><li>Accuracy and timeliness of pricing and market intelligence reports.</li><li>Reduction in uncompetitive pricing and missed commercial opportunities.</li></ol><p>Ideal Candidate Profile</p><p>The ideal candidate is someone who understands both the <strong>data and the business side of airline ticketing</strong>.</p><p>We are <strong>not</strong> looking for someone who only prepares reports or tracks numbers. We need an individual who can study the data, understand market dynamics, identify opportunities, and proactively recommend:</p><ul><li>Which US cities should we focus on?</li><li>Which India-bound sectors should we promote?</li><li>What fares should we display on our website?</li><li>What markup should we apply to online bookings versus agent-assisted bookings?</li><li>Which routes and customer segments generate the highest profitability?</li><li>Which deals should we push through digital marketing campaigns?</li><li>Where are we losing bookings because of uncompetitive pricing?</li><li>How can we improve revenue and profitability through smarter pricing decisions?</li></ul><p>The candidate should be capable of independently driving pricing intelligence and revenue optimization initiatives for the US travel business.</p><p>Thanks,</p>",
+      "showMultipleApply": true,
+      "groupId": 3714826,
+      "isTopGroup": 0,
+      "createdDate": 1797422034484,
+      "mode": "jp",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 750000,
+        "maximumSalary": 1100000,
+        "currency": "INR",
+        "hideSalary": false,
+        "variablePercentage": 0.0
+      },
+      "experienceText": "Senior level",
+      "minimumExperience": "8",
+      "maximumExperience": "13",
+      "applyByTime": "9:23 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1020",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Senior Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/12512138.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/12512138.gif",
+      "jobId": "031226036877",
+      "currency": "INR",
+      "footerPlaceholderLabel": "24 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "RG Group (Real Estate Developer, Noida)",
+      "isSaved": false,
+      "tagsAndSkills": "Data management,Tools,Analytics,Business analysis,Reporting,Data analysis,Sales analytics,Data Reporting",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "4-9 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "9-15 Lacs PA"
+        },
+        {
+          "type": "location",
+          "label": "Noida(Sector 67)"
+        }
+      ],
+      "companyId": 123458883,
+      "jdURL": "/job-listings-senior-data-analyst-rg-group-real-estate-developer-noida-noida-4-to-9-years-031226036877",
+      "staticUrl": "m-s-rg-residency-jobs-careers-125818978",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/rg-group-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 160,
+        "AggregateRating": "4.5",
+        "Title": "RG Group Reviews by Employees"
+      },
+      "jobDescription": " . Education : Bachelors or masters degree in Statistics,Mathematics,Economics,Computer Science,Data Analytics,Business Analytics,or a related field<br><br>Preferred candidate profile <br><br>Experience : Minimum 4+ years of relevant experience as a Data Analyst / MIS Analyst / Business Analyst<br><br>Strong hands-on experience in Microsoft Power BI,including dashboard development and DAX",
+      "showMultipleApply": true,
+      "groupId": 12512138,
+      "isTopGroup": 0,
+      "createdDate": 1796299413763,
+      "mode": "jp",
+      "board": "1",
+      "vacancy": 2,
+      "salaryDetail": {
+        "minimumSalary": 900000,
+        "maximumSalary": 1500000,
+        "currency": "INR",
+        "hideSalary": false,
+        "variablePercentage": 0.0
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "4",
+      "maximumExperience": "9",
+      "applyByTime": "9:33 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/1012330.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/1012330.gif",
+      "jobId": "280125500558",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Magic Bus",
+      "isSaved": false,
+      "tagsAndSkills": "Pivot,Analysis,Operations,Dashboard Development,Quality,MIS,Reporting,Development",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "3-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 1840876,
+      "jdURL": "/job-listings-data-analyst-magic-bus-noida-3-to-8-years-280125500558",
+      "staticUrl": "magic-bus-jobs-careers-8056",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/magicbus-india-foundation-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 905,
+        "AggregateRating": "3.9",
+        "Title": "Magic Bus India Foundation Reviews by Employees"
+      },
+      "jobDescription": "Minimum requirement is Graduation<br><br> . Tech support to the Operations team . Tech platform training to team members whenever required<br><br>Minimum 03 years of work experience involving Data entry,analysis,and presentation work<br><br> . Qualification and Experience . (essential unless otherwise stated):  . .",
+      "showMultipleApply": false,
+      "groupId": 1012330,
+      "isTopGroup": 0,
+      "createdDate": 1738063351000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "3",
+      "maximumExperience": "8",
+      "applyByTime": "8:52 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=280125500558&logstr=srprestapi",
+      "applyRedirectUrl": "https://www.magicbus.org/searchjob.php?id=203",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4623531.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4623531.gif",
+      "jobId": "251024501716",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Rightwave Infosolutions",
+      "isSaved": false,
+      "tagsAndSkills": "Process design,Google Analytics,Linguistics,Market research,Data quality,Data Analyst,Reporting tools,CRM",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "3-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 1845814,
+      "jdURL": "/job-listings-data-analyst-rightwave-infosolutions-pvt-ltd-noida-3-to-8-years-251024501716",
+      "staticUrl": "rightwave-infosolutions-jobs-careers-22327",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/rightwave-infosolutions-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 20,
+        "AggregateRating": "2.8",
+        "Title": "Rightwave Infosolutions Reviews by Employees"
+      },
+      "jobDescription": "Not only do we provide competitive compensation,but our employees have the opportunity to work with industry-leading clients,learn the latest techniques and technologies,and help change the future of marketing. Job Title - Data Analyst <br><br>Experience : Min 3 Years,IT / Computers Software Preferred <br><br>Experience on working on complex Large Data reports. Key Skills",
+      "showMultipleApply": false,
+      "groupId": 4623531,
+      "isTopGroup": 0,
+      "createdDate": 1729849278000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "3",
+      "maximumExperience": "8",
+      "applyByTime": "7:11 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=251024501716&logstr=srprestapi",
+      "applyRedirectUrl": "https://rightwave.com/rwi/data-analyst",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Sr . Data Analyst / Data Manager",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/8865289.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/8865289.gif",
+      "jobId": "181226500651",
+      "currency": "INR",
+      "footerPlaceholderLabel": "9 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Kritikal Securescan",
+      "isSaved": false,
+      "tagsAndSkills": "Collections,Scripting,Data Handling,Management,Mathematics,SQL,Maintenance,Design",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "4-10 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 2034080,
+      "jdURL": "/job-listings-sr-data-analyst-data-manager-kritikal-securescan-pvt-ltd-noida-4-to-10-years-181226500651",
+      "staticUrl": "kritikal-securescan-jobs-careers-2034080",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/kritikal-securescan-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 2,
+        "AggregateRating": "3.0",
+        "Title": "KritiKal SecureScan Reviews by Employees"
+      },
+      "jobDescription": "BTech from a recognised university. 4 10 years of professional experience. <br><br>Experience in building or using automation tools for data processing.  . Ability to manage tasks and mentor junior team members effectively.  . Good communication and documentation skills<br><br>Qualifications Required Skills<br><br>Experience in data analysis,preferably in video / image-based domains.",
+      "showMultipleApply": false,
+      "groupId": 8865289,
+      "isTopGroup": 0,
+      "createdDate": 1797586611000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "4",
+      "maximumExperience": "10",
+      "applyByTime": "7:06 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=181226500651&logstr=srprestapi",
+      "applyRedirectUrl": "https://www.vehant.com/jobs/sr-data-analyst-data-manager/",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Data Analyst | IT Consulting MNC",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/1016.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/1016.gif",
+      "jobId": "271126948274",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Hindco Recruitment Consultants",
+      "isSaved": false,
+      "tagsAndSkills": "Data extraction,SQL,Reporting,Bi,Matplotlib,Intelligence,Extraction,IT consulting",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "4-9 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 512,
+      "jdURL": "/job-listings-data-analyst-it-consulting-mnc-hindco-recruitment-consultants-noida-4-to-9-years-271126948274",
+      "staticUrl": "hindco-recruitment-consultants-jobs-careers-512",
+      "jobDescription": "4+ years of experience working as Data Analyst or in similar role<br><br> Experience with data visualization tools",
+      "showMultipleApply": true,
+      "groupId": 1016,
+      "isTopGroup": 0,
+      "createdDate": 1795782360078,
+      "hiringFor": "Leading Client",
+      "consultant": true,
+      "hideClientName": false,
+      "mode": "jp",
+      "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/1016.gif",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "4",
+      "maximumExperience": "9",
+      "applyByTime": "9:56 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Sr. Data Analyst\\/Data Manager",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4638499.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4638499.gif",
+      "jobId": "010825502334",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Vehant Technologies",
+      "isSaved": false,
+      "tagsAndSkills": "Data analysis,metadata,Automation tools,Data processing,model development,Mentor,Data Analyst,Management",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "3-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 3883764,
+      "jdURL": "/job-listings-sr-data-analyst-data-manager-vehant-technologies-private-limited-noida-3-to-8-years-010825502334",
+      "staticUrl": "vehant-technologies-jobs-careers-1934640",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/vehant-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 201,
+        "AggregateRating": "3.7",
+        "Title": "Vehant Technologies Reviews by Employees"
+      },
+      "jobDescription": "The ideal candidate should be proactive,hands-on,and capable of handling a small team.  . Key Responsibilities . Data Cataloging & Management .  <br><br>Qualifications & Required Skills .  . BTech.  .  <br><br>Experience in data analysis,preferably in video / image-based domains<br><br> . Years of Experience: 3-8 Years",
+      "showMultipleApply": false,
+      "groupId": 4638499,
+      "isTopGroup": 0,
+      "createdDate": 1754045200000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "3",
+      "maximumExperience": "8",
+      "applyByTime": "8:16 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=010825502334&logstr=srprestapi",
+      "applyRedirectUrl": "https://www.vehant.com/jobs/sr-data-analyst-data-manager",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Business Process & Compliance",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/201640.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/201640.gif",
+      "jobId": "031226034740",
+      "currency": "INR",
+      "footerPlaceholderLabel": "24 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Inventive Software Solutions",
+      "isSaved": false,
+      "tagsAndSkills": "Business strategy,Internal audit,ISO,Auditing,Planning,Compliance,Business planning,Business process",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-10 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida(Sector 67)"
+        }
+      ],
+      "companyId": 124044388,
+      "jdURL": "/job-listings-business-process-compliance-inventive-software-solutions-noida-5-to-10-years-031226034740",
+      "staticUrl": "inventive-solutions-jobs-careers-349213",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/inventive-software-solutions-pvt-dot-ltd-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 223,
+        "AggregateRating": "3.6",
+        "Title": "INVENTIVE SOFTWARE SOLUTIONS Reviews by Employees"
+      },
+      "jobDescription": "<p> </p><p><strong>Key Responsibilities</strong></p><ul><li>Coordinate      with business verticals and group entities on process, compliance, and      governance matters.</li><li>Plan and      conduct risk-based internal process audits across departments and project      operations.</li><li>Monitor      project and contract execution, ensuring adherence to contractual terms,      timelines, and quality standards.</li><li>Manage ISO      certifications, government/PSU empanelments, registrations, and timely      renewals.</li><li>Identify      process gaps, compliance deviations, and operational risks, ensuring      timely corrective actions.</li><li>Develop,      review, and implement organizational policies, SOPs, work instructions,      and procedures.</li><li>Establish      internal controls, standardize business processes, and strengthen      governance frameworks.</li><li>Maintain      compliance trackers, audit reports, MIS, and management dashboards.</li><li>Coordinate      with external auditors, certification bodies, government authorities, and      internal stakeholders.</li><li>Support due      diligence, new business setup, process integration, and continuous process      improvement.</li></ul><br /><p><strong>QUALIFICATIONS, EXPERIENCE & SKILLS</strong></p><ul><li>B.E./B. Tech      or Graduation in Commerce, Management, or Law; MBA/PGDM preferred.</li><li>812 years      of relevant experience in Internal Audit, Process Audit, Quality,      Compliance, Programme Management, or Corporate Governance, preferably in      Power, Energy, Infrastructure, Utility, EPC, or PSU environments.</li><li>Lead      Auditor/Internal Auditor certification in ISO 9001, ISO 14001, ISO 45001,      and ISO 50001 will be an added advantage.</li><li>Strong      knowledge of process mapping, risk-based audits, gap analysis, and      root-cause analysis.</li><li>Understanding      of ISO management systems, certification, surveillance audits, and      compliance requirements.</li><li>Expertise in      drafting and reviewing organizational policies, SOPs, procedures, and      process documentation.</li><li>Working      knowledge of PSU/Government procurement frameworks, tendering, vendor      empanelment, and contract management.</li><li>Strong      understanding of statutory, regulatory, contractual, and organizational      compliance requirements.</li><li>Proficiency      in MS Excel, MIS reporting, dashboards, data analysis, and management      presentations.</li><li>Excellent      report writing, documentation, analytical, and presentation skills.</li><li>Strong      communication, leadership, stakeholder management, and cross-functional      coordination abilities.</li><li>Good      problem-solving, decision-making, and project management skills.</li><li>Ability to      independently manage multiple assignments, drive process improvements, and      ensure timely closure of audit observations.</li><li>High level      of integrity, accountability, ownership, attention to detail, and      professional ethics.</li></ul><br /><br />",
+      "showMultipleApply": true,
+      "groupId": 201640,
+      "isTopGroup": 0,
+      "createdDate": 1796298149109,
+      "mode": "jp",
+      "board": "1",
+      "vacancy": 2,
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "5",
+      "maximumExperience": "10",
+      "applyByTime": "9:12 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1156",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Data Analyst - 5+ Years | Power Bi+ SQL +Excel |Noida | 5.5 Days",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/218544.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/218544.gif",
+      "jobId": "111226016562",
+      "currency": "INR",
+      "footerPlaceholderLabel": "16 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Ienergizer",
+      "isSaved": false,
+      "tagsAndSkills": "Power Bi,SQL,Reporting,Birt,Dax,Excel,Advanced Excel,Bi",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-10 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "6.5-12 Lacs PA"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 1129648,
+      "jdURL": "/job-listings-data-analyst-5-years-power-bi-sql-excel-noida-5-5-days-ienergizer-noida-5-to-10-years-111226016562",
+      "staticUrl": "ienergizer-jobs-careers-541",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/ienergizer-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 29879,
+        "AggregateRating": "4.3",
+        "Title": "iEnergizer Reviews by Employees"
+      },
+      "jobDescription": "Shifts : 9 hrs.  <br><br>Working Mode : Only work from Office (No hybrid / no wfh/ no remote)<br><br>Experience in handling reporting packages like Business Objects,programming (Javascript,XML,or ETL frameworks),databases",
+      "showMultipleApply": true,
+      "groupId": 218544,
+      "isTopGroup": 0,
+      "createdDate": 1796972271507,
+      "mode": "jp",
+      "board": "1",
+      "vacancy": 2,
+      "salaryDetail": {
+        "minimumSalary": 650000,
+        "maximumSalary": 1200000,
+        "currency": "INR",
+        "hideSalary": false,
+        "variablePercentage": 0.0
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "5",
+      "maximumExperience": "10",
+      "applyByTime": "4:27 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Senior Financial Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/6508289.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/6508289.gif",
+      "jobId": "170326504762",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Simcorp",
+      "isSaved": false,
+      "tagsAndSkills": "Automation,Data analysis,Operational excellence,Data management,Analytical,Reconciliation,Workflow,Business intelligence",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-10 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 6984117,
+      "jdURL": "/job-listings-senior-financial-data-analyst-simcorp-noida-5-to-10-years-170326504762",
+      "staticUrl": "simcorp-jobs-careers-6970575",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/simcorp-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 96,
+        "AggregateRating": "4.0",
+        "Title": "SimCorp India Reviews by Employees"
+      },
+      "jobDescription": "Financial Data Platforms (Preferred) <br><br>With typically 5+ years of experience in financial data analysis,this role involves overseeing the collection,validation,and reporting of financial data,ensuring that it meets high standards of accuracy,integrity,and compliance",
+      "showMultipleApply": false,
+      "groupId": 6508289,
+      "isTopGroup": 0,
+      "createdDate": 1773754396000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "5",
+      "maximumExperience": "10",
+      "applyByTime": "11:03 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=170326504762&logstr=srprestapi",
+      "applyRedirectUrl": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs/job/Noida/Senior-Financial-Data-Analyst_R-211113",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1018",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "OPD manager",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/7402905.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/7402905.gif",
+      "jobId": "211226004800",
+      "currency": "INR",
+      "footerPlaceholderLabel": "6 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Yatharth Super Speciality Hospitals",
+      "isSaved": false,
+      "tagsAndSkills": "Quality management,Billing,Patient relations,Problem solving,Operations,Administration,Patient care,Team",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "7-12 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida(Bhangel)"
+        }
+      ],
+      "companyId": 123464243,
+      "jdURL": "/job-listings-opd-manager-yatharth-super-speciality-hospitals-noida-7-to-12-years-211226004800",
+      "staticUrl": "yatharth-super-speciality-hospitals-jobs-careers-123464243",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/yatharth-hospital-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 429,
+        "AggregateRating": "3.8",
+        "Title": "Yatharth Hospital Reviews by Employees"
+      },
+      "jobDescription": "Preferred candidate profile . 7-10+ years of experience in hospital OPD operations or hospital administration<br><br>Experience in managing multidisciplinary teams and coordinating with consultants<br><br>Hands-on experience with Hospital Information System (HIS / HMS)<br><br>Experience in monitoring OPD footfall,patient waiting time,and consultant utilization",
+      "showMultipleApply": true,
+      "groupId": 7402905,
+      "isTopGroup": 0,
+      "createdDate": 1797831616305,
+      "mode": "jp",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "7",
+      "maximumExperience": "12",
+      "applyByTime": "3:10 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1113",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Data Engineer",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/371408.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/371408.gif",
+      "jobId": "041126502823",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Rockwell Automation",
+      "isSaved": false,
+      "tagsAndSkills": "Data management,Microsoft Azure,Integration,Architecture,Cd Tools,Cloud,Agile methodology,Tools",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "3-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 3124988,
+      "jdURL": "/job-listings-data-engineer-rockwell-automation-noida-3-to-8-years-041126502823",
+      "staticUrl": "rockwell-automation-jobs-careers-10688",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/rockwell-automation-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 1010,
+        "AggregateRating": "3.9",
+        "Title": "Rockwell Automation Reviews by Employees"
+      },
+      "jobDescription": "Bachelors degree in Computer Science,Software Engineering,Information Systems,or a related field.  <br><br>The Preferred - You Might Also Have <br><br>Experience in the full systems development lifecycle and Agile methodologies.  . Proficiency in data management technologies such as Azure ADF,ADLS,SQL,Databricks,SAP Data Services,and tabular models.",
+      "showMultipleApply": false,
+      "groupId": 371408,
+      "isTopGroup": 0,
+      "createdDate": 1793790737000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "3",
+      "maximumExperience": "8",
+      "applyByTime": "8:42 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=041126502823&logstr=srprestapi",
+      "applyRedirectUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Data-Engineer_R26-6758?locationCountry=c4f78be1a8f14da0ab49ce1162348a5e",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "brandedJD": {
+        "templateId": 3571
+      },
+      "roleCategoryGid": "1028",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Senior Consultant - Data Engineering-Data Analysis",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/377298.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/377298.gif",
+      "jobId": "250826503543",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Bristlecone",
+      "isSaved": false,
+      "tagsAndSkills": "Dashboard Development,Processing,Dashboards,Data,Data Engineering,Data warehousing,Warehouse,Consulting",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 793092,
+      "jdURL": "/job-listings-senior-consultant-data-engineering-data-analysis-bristlecone-noida-5-to-8-years-250826503543",
+      "staticUrl": "bristlecone-jobs-careers-6181",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/bristlecone-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 825,
+        "AggregateRating": "3.5",
+        "Title": "Bristlecone Reviews by Employees"
+      },
+      "jobDescription": "Identify trends,patterns,and anomalies in large datasets and present findings to both technical and non-technical audiences.  . Disclaimer: This job description has been sourced from a public domain and may have been modified by Naukri.com to improve clarity for our users",
+      "showMultipleApply": false,
+      "groupId": 377298,
+      "isTopGroup": 0,
+      "createdDate": 1787659559000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "5",
+      "maximumExperience": "8",
+      "applyByTime": "9:35 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=250826503543&logstr=srprestapi",
+      "applyRedirectUrl": "https://iaagiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21760",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1019",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Lead Data Analyst/Senior Data Annotator",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4799477.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4799477.gif",
+      "jobId": "170625502222",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Garudauav",
+      "isSaved": false,
+      "tagsAndSkills": "Coding,Javascript,lead data analyst,Data analysis,Senior,Data",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "4-9 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 4767666,
+      "jdURL": "/job-listings-lead-data-analyst-senior-data-annotator-garudauav-soft-solutions-pvt-ltd-noida-4-to-9-years-170625502222",
+      "staticUrl": "garudauav-jobs-careers-4767666",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/garudauav-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 34,
+        "AggregateRating": "3.6",
+        "Title": "GarudaUAV Reviews by Employees"
+      },
+      "jobDescription": "Lead Data Analyst/Senior Data Annotator  <ul> <li> Excellent knowledge of Node.js development.  </li> <li> Minimum 4 years of coding experience in Node.js, JavaScript, and Databases.  </li> <span> <i> </i> JD  </span> </ul>",
+      "showMultipleApply": false,
+      "groupId": 4799477,
+      "isTopGroup": 0,
+      "createdDate": 1750161325000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "4",
+      "maximumExperience": "9",
+      "applyByTime": "9:25 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=170625502222&logstr=srprestapi",
+      "applyRedirectUrl": "https://garudauav.com/join-us",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1025",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Senior Software Engineer - Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/43092.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/43092.gif",
+      "jobId": "100826505311",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Livecareer",
+      "isSaved": false,
+      "tagsAndSkills": "data analysis,data analytics,adwords,airflow,enterprise data warehouse,customer engagement,business intelligence,data analyst",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-10 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 1643974,
+      "jdURL": "/job-listings-senior-software-engineer-data-analyst-livecareer-india-private-limited-noida-5-to-10-years-100826505311",
+      "staticUrl": "livecareer-jobs-careers-1643974",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/livecareer-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 5,
+        "AggregateRating": "4.1",
+        "Title": "LiveCareer Reviews by Employees"
+      },
+      "jobDescription": " Disclaimer: This job description has been sourced from a public domain and may have been modified by Naukri.com to improve clarity for our users<br><br> 5+ Years of experience in Data Analytics fields.  . Have worked on business consulting projects",
+      "showMultipleApply": false,
+      "groupId": 43092,
+      "isTopGroup": 0,
+      "createdDate": 1786364530000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "5",
+      "maximumExperience": "10",
+      "applyByTime": "9:52 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=100826505311&logstr=srprestapi",
+      "applyRedirectUrl": "https://www.bold.com/job-description/senior-software-engineer-data-analyst-3/",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1020",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Data Scientist",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4582937.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4582937.gif",
+      "jobId": "251126024847",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "BonusHub",
+      "isSaved": false,
+      "tagsAndSkills": "Data Science,Statistical modeling,Predictive modeling,Processing,Languages,Data,Modeling,Predictive",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "3-8 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "10-20 Lacs PA"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 5023406,
+      "jdURL": "/job-listings-data-scientist-bonushub-noida-3-to-8-years-251126024847",
+      "staticUrl": "bonushub-jobs-careers-4582592",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/bonushub-digital-solutions-pvt-ltd-dot-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 44,
+        "AggregateRating": "3.5",
+        "Title": "BonusHub Digital Solutions Reviews by Employees"
+      },
+      "jobDescription": "Bachelors or Masters degree in Data Science,Statistics,Mathematics,Computer Science,Engineering or a related quantitative field<br><br>Good grasp of statistical analysis,data modelling and machine learning<br><br>Find trends,patterns and correlations in large datasets to improve merchant engagement,customer experience,payment performance,revenue and efficiency",
+      "showMultipleApply": true,
+      "groupId": 4582937,
+      "isTopGroup": 0,
+      "createdDate": 1795598519543,
+      "mode": "jp",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 1000000,
+        "maximumSalary": 2000000,
+        "currency": "INR",
+        "hideSalary": false,
+        "variablePercentage": 0.0
+      },
+      "experienceText": "Associate level",
+      "minimumExperience": "3",
+      "maximumExperience": "8",
+      "applyByTime": "6:51 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1020",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Business Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4653200.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4653200.gif",
+      "jobId": "071226002392",
+      "currency": "INR",
+      "footerPlaceholderLabel": "20 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Rarr Technologies",
+      "isSaved": false,
+      "tagsAndSkills": "Data analysis,Migration,Data,Warehouse,Analysis,SQL,Data warehousing,Data migration",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "8-13 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Hybrid - Noida, Bengaluru, Mumbai (All Areas)"
+        }
+      ],
+      "companyId": 5480988,
+      "jdURL": "/job-listings-business-data-analyst-rarr-technologies-noida-bengaluru-mumbai-all-areas-8-to-13-years-071226002392",
+      "staticUrl": "rarr-technologies-jobs-careers-5480988",
+      "jobDescription": "<p> </p><p>Apply knowledge of <strong>manufacturing business processes</strong> and <strong>data warehouse concepts</strong> to analyse data, develop insights, and support business solutions. The role involves requirements documentation, technical data mapping, stakeholder communication, cross-functional collaboration, and <strong>JIRA backlog and sprint management</strong>.</p><p><strong>Responsibilities</strong></p><ul><li>Use functional understanding of <strong>manufacturing business processes</strong> to support analysis and solution development.</li><li>Write <strong>Business Requirements Documents (BRDs)</strong> and prepare <strong>Source-to-Target Mapping</strong>, including technical data mapping.</li><li>Apply knowledge of <strong>data warehouse concepts</strong> to data analysis and business requirements.</li><li>Analyse data to identify <strong>trends, patterns, and relationships</strong>.</li><li>Develop hypotheses to explain observations and recommend solutions.</li><li>Use <strong>statistical methods</strong> to analyse data and draw conclusions.</li><li>Communicate findings clearly and concisely to stakeholders, and prepare reports and presentations for internal and external audiences.</li><li>Collaborate with cross-functional teams to implement solutions, monitor results, and recommend improvements.</li><li>Manage stakeholder relationships and stay current with industry trends, best practices, and company products and services.</li><li>Train new employees on company processes and procedures.</li><li>Create and manage <strong>JIRA product backlogs</strong> and support sprint planning.</li></ul><br />",
+      "showMultipleApply": true,
+      "groupId": 4653200,
+      "isTopGroup": 0,
+      "createdDate": 1796618831919,
+      "consultant": true,
+      "hideClientName": true,
+      "clientHeadline": "Rarr Technologies",
+      "mode": "jp",
+      "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/4653200.gif",
+      "board": "1",
+      "vacancy": 2,
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Senior level",
+      "minimumExperience": "8",
+      "maximumExperience": "13",
+      "applyByTime": "2:17 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1082",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "SQL Server ||  SSIS  || SQL AGENT || DATA Scientist",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/12391633.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/12391633.gif",
+      "jobId": "081226003808",
+      "currency": "INR",
+      "footerPlaceholderLabel": "19 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Independent Recruitment Consultant (freelancer)",
+      "isSaved": false,
+      "tagsAndSkills": "SQL,SSIS,Rest,Monitoring,SOAP,Root cause analysis,Root cause,Incident management",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "7-11 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Remote"
+        }
+      ],
+      "companyId": 124522424,
+      "jdURL": "/job-listings-sql-server-ssis-sql-agent-data-scientist-independent-recruitment-consultant-freelancer-noida-7-to-11-years-081226003808",
+      "staticUrl": "independent-recruitment-consultant-freelancer-jobs-careers-5030",
+      "jobDescription": "Preferred Experience:  . 7yr-11 yrs experience <br><br>Experience supporting high-volume enterprise applications<br><br>Hands-on experience resolving SSIS / ETL failures and data synchronization issues<br><br>Experience with on-premise infrastructure. .",
+      "showMultipleApply": true,
+      "groupId": 12391633,
+      "isTopGroup": 0,
+      "createdDate": 1796706935318,
+      "hiringFor": "IT Consultancy Group",
+      "consultant": true,
+      "hideClientName": false,
+      "mode": "jp",
+      "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/12391633.gif",
+      "board": "1",
+      "vacancy": 5,
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "7",
+      "maximumExperience": "11",
+      "applyByTime": "2:45 PM",
+      "companyApplyJob": false,
+      "walkinJob": false,
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": true,
+      "roleCategoryGid": "1019",
+      "todaysJob": false,
+      "jobAgentEligle": true,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Lead Financial Data Analyst",
+      "logoPath": "https://img.naukimg.com/logo_images/groups/v1/6508289.gif",
+      "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/6508289.gif",
+      "jobId": "090626502785",
+      "currency": "INR",
+      "footerPlaceholderLabel": "30+ Days Ago",
+      "footerPlaceholderColor": "grey",
+      "companyName": "Simcorp",
+      "isSaved": false,
+      "tagsAndSkills": "Fixed income,Quality,Management,Fix,Change,Financial analysis,Investment,Operational risk",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "6-11 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "Not disclosed"
+        },
+        {
+          "type": "location",
+          "label": "Noida"
+        }
+      ],
+      "companyId": 6984117,
+      "jdURL": "/job-listings-lead-financial-data-analyst-simcorp-noida-6-to-11-years-090626502785",
+      "staticUrl": "simcorp-jobs-careers-6970575",
+      "ambitionBoxData": {
+        "Url": "https://www.ambitionbox.com/reviews/simcorp-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri&cvid=aa84e624618448d187fd124cb7c698c5",
+        "ReviewsCount": 96,
+        "AggregateRating": "4.0",
+        "Title": "SimCorp India Reviews by Employees"
+      },
+      "jobDescription": "With typically 6+ years of experience,the IC5 analyst serves as a subject-matter expert and escalation point for complex data issues,client incidents,and operational challenges",
+      "showMultipleApply": false,
+      "groupId": 6508289,
+      "isTopGroup": 0,
+      "createdDate": 1781007916000,
+      "mode": "crawled",
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 0,
+        "maximumSalary": 0,
+        "currency": "INR",
+        "hideSalary": true,
+        "variablePercentage": 0.0,
+        "minSalaryPerMonth": 0,
+        "maxSalaryPerMonth": 0,
+        "ctcBreakup": {}
+      },
+      "experienceText": "Mid level",
+      "minimumExperience": "6",
+      "maximumExperience": "11",
+      "applyByTime": "9:55 PM",
+      "companyApplyJob": true,
+      "walkinJob": false,
+      "companyApplyUrl": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=090626502785&logstr=srprestapi",
+      "applyRedirectUrl": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs/job/Noida/Lead-Financial-Data-Analyst_R-211424",
+      "segmentedTemplateId": "Template1",
+      "questionnaireIdPresent": false,
+      "roleCategoryGid": "1033",
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    }
+  ],
+  "fatFooter": [
+    {
+      "tab": "Noida",
+      "highlight": true,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs In Noida",
+          "url": "https://www.naukri.com/data-scientist-jobs-in-noida"
+        },
+        {
+          "text": "Data Engineer Jobs In Noida",
+          "url": "https://www.naukri.com/data-engineer-jobs-in-noida"
+        },
+        {
+          "text": "Analyst Jobs In Noida",
+          "url": "https://www.naukri.com/analyst-jobs-in-noida"
+        },
+        {
+          "text": "Quality Analyst Jobs In Noida",
+          "url": "https://www.naukri.com/quality-analyst-jobs-in-noida"
+        },
+        {
+          "text": "Business Analyst Jobs In Noida",
+          "url": "https://www.naukri.com/business-analyst-jobs-in-noida"
+        },
+        {
+          "text": "Research Analyst Jobs In Noida",
+          "url": "https://www.naukri.com/research-analyst-jobs-in-noida"
+        },
+        {
+          "text": "Reporting Analyst Jobs In Noida",
+          "url": "https://www.naukri.com/reporting-analyst-jobs-in-noida"
+        },
+        {
+          "text": "Data Analyst 2 Jobs In Noida",
+          "url": "https://www.naukri.com/data-analyst-2-jobs-in-noida"
+        },
+        {
+          "text": "IT Data Analyst Jobs In Noida",
+          "url": "https://www.naukri.com/it-data-analyst-jobs-in-noida"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs In Noida",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs-in-noida"
+        }
+      ]
+    },
+    {
+      "tab": "Bangalore",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs In Bangalore",
+          "url": "https://www.naukri.com/data-scientist-jobs-in-bangalore"
+        },
+        {
+          "text": "Data Engineer Jobs In Bangalore",
+          "url": "https://www.naukri.com/data-engineer-jobs-in-bangalore"
+        },
+        {
+          "text": "Analyst Jobs In Bangalore",
+          "url": "https://www.naukri.com/analyst-jobs-in-bangalore"
+        },
+        {
+          "text": "Quality Analyst Jobs In Bangalore",
+          "url": "https://www.naukri.com/quality-analyst-jobs-in-bangalore"
+        },
+        {
+          "text": "Business Analyst Jobs In Bangalore",
+          "url": "https://www.naukri.com/business-analyst-jobs-in-bangalore"
+        },
+        {
+          "text": "Research Analyst Jobs In Bangalore",
+          "url": "https://www.naukri.com/research-analyst-jobs-in-bangalore"
+        },
+        {
+          "text": "Reporting Analyst Jobs In Bangalore",
+          "url": "https://www.naukri.com/reporting-analyst-jobs-in-bangalore"
+        },
+        {
+          "text": "Data Analyst 2 Jobs In Bangalore",
+          "url": "https://www.naukri.com/data-analyst-2-jobs-in-bangalore"
+        },
+        {
+          "text": "IT Data Analyst Jobs In Bangalore",
+          "url": "https://www.naukri.com/it-data-analyst-jobs-in-bangalore"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs In Bangalore",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs-in-bangalore"
+        }
+      ]
+    },
+    {
+      "tab": "Delhi NCR",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/data-scientist-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Data Engineer Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/data-engineer-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Analyst Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/analyst-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Quality Analyst Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/quality-analyst-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Business Analyst Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/business-analyst-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Research Analyst Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/research-analyst-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Reporting Analyst Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/reporting-analyst-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Data Analyst 2 Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/data-analyst-2-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "IT Data Analyst Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/it-data-analyst-jobs-in-delhi-ncr"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs In Delhi NCR",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs-in-delhi-ncr"
+        }
+      ]
+    },
+    {
+      "tab": "Hyderabad Secunderabad",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/data-scientist-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Data Engineer Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/data-engineer-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Analyst Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/analyst-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Quality Analyst Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/quality-analyst-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Business Analyst Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/business-analyst-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Research Analyst Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/research-analyst-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Reporting Analyst Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/reporting-analyst-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Data Analyst 2 Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/data-analyst-2-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "IT Data Analyst Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/it-data-analyst-jobs-in-hyderabad-secunderabad"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs In Hyderabad Secunderabad",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs-in-hyderabad-secunderabad"
+        }
+      ]
+    },
+    {
+      "tab": "Mumbai",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs In Mumbai",
+          "url": "https://www.naukri.com/data-scientist-jobs-in-mumbai"
+        },
+        {
+          "text": "Data Engineer Jobs In Mumbai",
+          "url": "https://www.naukri.com/data-engineer-jobs-in-mumbai"
+        },
+        {
+          "text": "Analyst Jobs In Mumbai",
+          "url": "https://www.naukri.com/analyst-jobs-in-mumbai"
+        },
+        {
+          "text": "Quality Analyst Jobs In Mumbai",
+          "url": "https://www.naukri.com/quality-analyst-jobs-in-mumbai"
+        },
+        {
+          "text": "Business Analyst Jobs In Mumbai",
+          "url": "https://www.naukri.com/business-analyst-jobs-in-mumbai"
+        },
+        {
+          "text": "Research Analyst Jobs In Mumbai",
+          "url": "https://www.naukri.com/research-analyst-jobs-in-mumbai"
+        },
+        {
+          "text": "Reporting Analyst Jobs In Mumbai",
+          "url": "https://www.naukri.com/reporting-analyst-jobs-in-mumbai"
+        },
+        {
+          "text": "Data Analyst 2 Jobs In Mumbai",
+          "url": "https://www.naukri.com/data-analyst-2-jobs-in-mumbai"
+        },
+        {
+          "text": "IT Data Analyst Jobs In Mumbai",
+          "url": "https://www.naukri.com/it-data-analyst-jobs-in-mumbai"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs In Mumbai",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs-in-mumbai"
+        }
+      ]
+    },
+    {
+      "tab": "Chennai",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs In Chennai",
+          "url": "https://www.naukri.com/data-scientist-jobs-in-chennai"
+        },
+        {
+          "text": "Data Engineer Jobs In Chennai",
+          "url": "https://www.naukri.com/data-engineer-jobs-in-chennai"
+        },
+        {
+          "text": "Analyst Jobs In Chennai",
+          "url": "https://www.naukri.com/analyst-jobs-in-chennai"
+        },
+        {
+          "text": "Quality Analyst Jobs In Chennai",
+          "url": "https://www.naukri.com/quality-analyst-jobs-in-chennai"
+        },
+        {
+          "text": "Business Analyst Jobs In Chennai",
+          "url": "https://www.naukri.com/business-analyst-jobs-in-chennai"
+        },
+        {
+          "text": "Research Analyst Jobs In Chennai",
+          "url": "https://www.naukri.com/research-analyst-jobs-in-chennai"
+        },
+        {
+          "text": "Reporting Analyst Jobs In Chennai",
+          "url": "https://www.naukri.com/reporting-analyst-jobs-in-chennai"
+        },
+        {
+          "text": "Data Analyst 2 Jobs In Chennai",
+          "url": "https://www.naukri.com/data-analyst-2-jobs-in-chennai"
+        },
+        {
+          "text": "IT Data Analyst Jobs In Chennai",
+          "url": "https://www.naukri.com/it-data-analyst-jobs-in-chennai"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs In Chennai",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs-in-chennai"
+        }
+      ]
+    },
+    {
+      "tab": "All Jobs",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Data Scientist Jobs",
+          "url": "https://www.naukri.com/data-scientist-jobs"
+        },
+        {
+          "text": "Data Engineer Jobs",
+          "url": "https://www.naukri.com/data-engineer-jobs"
+        },
+        {
+          "text": "Analyst Jobs",
+          "url": "https://www.naukri.com/analyst-jobs"
+        },
+        {
+          "text": "Quality Analyst Jobs",
+          "url": "https://www.naukri.com/quality-analyst-jobs"
+        },
+        {
+          "text": "Business Analyst Jobs",
+          "url": "https://www.naukri.com/business-analyst-jobs"
+        },
+        {
+          "text": "Research Analyst Jobs",
+          "url": "https://www.naukri.com/research-analyst-jobs"
+        },
+        {
+          "text": "Reporting Analyst Jobs",
+          "url": "https://www.naukri.com/reporting-analyst-jobs"
+        },
+        {
+          "text": "Data Analyst 2 Jobs",
+          "url": "https://www.naukri.com/data-analyst-2-jobs"
+        },
+        {
+          "text": "IT Data Analyst Jobs",
+          "url": "https://www.naukri.com/it-data-analyst-jobs"
+        },
+        {
+          "text": "Data Analyst For Freshers Jobs",
+          "url": "https://www.naukri.com/data-analyst-for-freshers-jobs"
+        }
+      ]
+    },
+    {
+      "tab": "Top Companies",
+      "highlight": false,
+      "urlSet": [
+        {
+          "text": "Infosys",
+          "url": "https://www.naukri.com/infosys-overview-13832"
+        },
+        {
+          "text": "Rockwell Automation",
+          "url": "https://www.naukri.com/rockwell-automation-overview-371408"
+        },
+        {
+          "text": "EY",
+          "url": "https://www.naukri.com/ey-overview-243080"
+        },
+        {
+          "text": "Birlasoft",
+          "url": "https://www.naukri.com/birlasoft-overview-219806"
+        },
+        {
+          "text": "Optum",
+          "url": "https://www.naukri.com/optum-overview-4847169"
+        },
+        {
+          "text": "Coforge",
+          "url": "https://www.naukri.com/coforge-overview-233334"
+        },
+        {
+          "text": "Fractal Analytics",
+          "url": "https://www.naukri.com/fractal-analytics-overview-3191404"
+        },
+        {
+          "text": "Sopra Steria",
+          "url": "https://www.naukri.com/sopra-steria-overview-1931748"
+        },
+        {
+          "text": "HCLTech",
+          "url": "https://www.naukri.com/hcltech-overview-194354"
+        },
+        {
+          "text": "Hexaware Technologies",
+          "url": "https://www.naukri.com/hexaware-technologies-overview-12466"
+        }
+      ]
+    }
+  ],
+  "suggesterModel": {
+    "qparams": {
+      "pFarea": 18
+    }
+  },
+  "seo": {
+    "title": "Data Analyst Jobs In Noida - 1467 Data Analyst Job Vacancies In Noida",
+    "descp": "Apply To Data Analyst Jobs In Noida On India's No. 1 Job Portal Naukri.com. Explore Latest Data Analyst Job Vacancies In Noida Now!"
+  },
+  "bellyFilters": {
+    "positions": [
+      7,
+      10
+    ],
+    "order": [
+      "salaryRange",
+      "topGroupId"
+    ]
+  },
+  "sid": "17983775323677764",
+  "isLoggedIn": true,
+  "variantName": "reg_algo_1",
+  "clusterOrder": [
+    "wfhType",
+    "experience",
+    "functionalAreaGid",
+    "salaryRange",
+    "business_size",
+    "roleGid",
+    "glbl_RoleCat",
+    "stipend",
+    "internshipDuration",
+    "ugCourseGid",
+    "employement",
+    "industryTypeGid",
+    "topCompanyId",
+    "topGroupId",
+    "freshness",
+    "citiesGid"
+  ],
+  "internshipSRP": false,
+  "pseudoJobCarousel": "pseudojob",
+  "pseudojob": [
+    {
+      "title": "AWS Data Engineer",
+      "jobId": "120826902064",
+      "jobType": "early access",
+      "currency": "INR",
+      "footerPlaceholderLabel": "3 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "isSaved": false,
+      "tagsAndSkills": "Analysis,Bricks,Scheduling,Reporting,Snowflake,Python,Job scheduling,ETL",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-10 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "13-18 Lacs P.A."
+        },
+        {
+          "type": "location",
+          "label": "Noida, Pune, Faridabad, Bengaluru, Greater Noida"
+        }
+      ],
+      "companyId": 7117769,
+      "jdURL": "/job-listings-aws-data-engineer-noida-pune-faridabad-bengaluru-greater-noida-5-to-10-years-120826902064",
+      "staticUrl": "Infoedge S2J-jobs-careers-7117769",
+      "ambitionBoxData": {
+        "Url": null,
+        "ReviewsCount": 50706,
+        "AggregateRating": "3.5",
+        "Title": null
+      },
+      "jobDescription": "Bachelors degree in Computer Science or related field<br><br> Masters degree preferred<br><br> knowledge of Delta Lake architecture preferred<br><br>Experience working with cloud platforms like AWS / Azure",
+      "createdDate": 1798062585290,
+      "similarCompanyLogos": [
+        "https://img.naukimg.com/logo_images/groups/v1/1582052.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/1402790.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/42932.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/927128.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/230078.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/4592441.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/4599347.gif"
+      ],
+      "companyTags": [
+        "Foreign MNC",
+        "Service",
+        "Highly Rated by Women"
+      ],
+      "rsjDetails": {
+        "subTitle": "Foreign IT Consulting MNC",
+        "lastSearchDate": 1798062585290
+      },
+      "mode": "resdexSearch",
+      "similarCompanyInfo": [
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/1582052.gif",
+          "groupName": "Thales"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/1402790.gif",
+          "groupName": "CGI"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/42932.gif",
+          "groupName": "Genpact"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/927128.gif",
+          "groupName": "Ricoh"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/230078.gif",
+          "groupName": "CGI"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/4592441.gif",
+          "groupName": "Epam Systems"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/4599347.gif",
+          "groupName": "Genpact Headstrong Capital Markets"
+        }
+      ],
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 1300000,
+        "maximumSalary": 1800000,
+        "currency": "INR",
+        "hideSalary": false,
+        "variablePercentage": 0.0
+      },
+      "questionnaireIdPresent": false,
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    },
+    {
+      "title": "Artificial Intelligence Developer",
+      "jobId": "130326902202",
+      "jobType": "early access",
+      "currency": "INR",
+      "footerPlaceholderLabel": "5 Days Ago",
+      "footerPlaceholderColor": "grey",
+      "isSaved": false,
+      "tagsAndSkills": "DNS,Dicom,Healthcare,Computer vision,Python,Artificial Intelligence,Computer,Healthcare Domain",
+      "placeholders": [
+        {
+          "type": "experience",
+          "label": "5-9 Yrs"
+        },
+        {
+          "type": "salary",
+          "label": "17-25 Lacs P.A."
+        },
+        {
+          "type": "location",
+          "label": "Noida, New Delhi, Faridabad, Gurugram, Bengaluru"
+        }
+      ],
+      "companyId": 7117769,
+      "jdURL": "/job-listings-artificial-intelligence-developer-noida-new-delhi-faridabad-gurugram-bengaluru-5-to-9-years-130326902202",
+      "staticUrl": "Infoedge S2J-jobs-careers-7117769",
+      "ambitionBoxData": {
+        "Url": null,
+        "ReviewsCount": 331,
+        "AggregateRating": "3.7",
+        "Title": null
+      },
+      "jobDescription": "Bachelors degree in Computer Science,Engineering or a related field<br><br> Masters degree preferred<br><br>Experience with computer vision libraries like OpenCV or PyTorchs Vision module is an added advantage",
+      "createdDate": 1797888727268,
+      "similarCompanyLogos": [
+        "https://img.naukimg.com/logo_images/groups/v1/530932.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/179424.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/1720322.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/126896.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/2832112.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/4559328.gif",
+        "https://img.naukimg.com/logo_images/groups/v1/2095704.gif"
+      ],
+      "companyTags": [
+        "Indian MNC",
+        "Service"
+      ],
+      "rsjDetails": {
+        "subTitle": "Firm in Telecom Domain",
+        "lastSearchDate": 1797888727268
+      },
+      "mode": "resdexSearch",
+      "similarCompanyInfo": [
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/530932.gif",
+          "groupName": "Radisys"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/179424.gif",
+          "groupName": "Vois"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/1720322.gif",
+          "groupName": "Viasat"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/126896.gif",
+          "groupName": "Airtel"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/2832112.gif",
+          "groupName": "Capgemini"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/4559328.gif",
+          "groupName": "Amantya Technologies"
+        },
+        {
+          "groupLogo": "https://img.naukimg.com/logo_images/groups/v1/2095704.gif",
+          "groupName": "Jio"
+        }
+      ],
+      "board": "1",
+      "salaryDetail": {
+        "minimumSalary": 1700000,
+        "maximumSalary": 2500000,
+        "currency": "INR",
+        "hideSalary": false,
+        "variablePercentage": 0.0
+      },
+      "questionnaireIdPresent": false,
+      "todaysJob": false,
+      "jobAgentEligle": false,
+      "segmentedQuestions": false,
+      "saved": false
+    }
+  ],
+  "showAgentPickedTag": false
+}

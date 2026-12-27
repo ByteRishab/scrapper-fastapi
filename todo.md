@@ -1,0 +1,1 @@
+- study the difference between headers made through an html form vs the headers provided through the docs page of fastapi

@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Job Search URL Generator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #263238;
+        }
+
+        label {
+            display: block;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 13px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .output {
+            margin-top: 30px;
+            padding: 20px;
+            background: #ecfdf5;
+            border-radius: 8px;
+            overflow-wrap: anywhere;
+        }
+
+        .copy-button {
+            background: #059669;
+        }
+
+        .copy-button:hover {
+            background: #047857;
+        }
+
+        .jobs-section {
+            margin-top: 36px;
+        }
+
+        .jobs-section h2 {
+            color: #263238;
+            margin-bottom: 6px;
+        }
+
+        .results-count {
+            color: #64748b;
+            margin-top: 0;
+        }
+
+        .job-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            margin-top: 16px;
+            padding: 20px;
+        }
+
+        .job-card h3 {
+            color: #1d4ed8;
+            margin: 0;
+        }
+
+        .company {
+            color: #475569;
+            font-weight: bold;
+            margin: 6px 0 14px;
+        }
+
+        .job-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .job-meta span {
+            background: #f1f5f9;
+            border-radius: 16px;
+            color: #334155;
+            font-size: 14px;
+            padding: 6px 10px;
+        }
+
+        .skills {
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .description {
+            color: #334155;
+            line-height: 1.5;
+        }
+
+        .job-link {
+            color: #2563eb;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Job Search URL Generator</h1>
+
+    <form action="/generate-url" method="POST">
+
+        <label>Enter Job Titles to look for</label>
+
+        <input
+            type="text"
+            name="titles"
+            placeholder="Data Analyst, Data Engineer, BI Developer"
+            value="{{ titles or '' }}"
+            required
+        >
+
+        <label>Enter Locations</label>
+
+        <input
+            type="text"
+            name="locations"
+            placeholder="Noida, Gurugram, Delhi"
+            value="{{ locations or '' }}"
+            required
+        >
+
+        <label>Experience (Years)</label>
+
+        <input
+            type="number"
+            name="experience"
+            min="0"
+            max="50"
+            placeholder="4"
+            value="{{ experience if experience is not none else '' }}"
+            required
+        >
+
+        <button type="submit">
+            Generate Job Search URL
+        </button>
+
+    </form>
+
+
+    {% if job_url %}
+
+    <div class="output">
+
+        <h3>Generated URL</h3>
+
+        <p id="generated-url">{{ job_url }}</p>
+
+        <button
+            type="button"
+            class="copy-button"
+            onclick="copyURL()"
+        >
+            Copy URL
+        </button>
+
+        <p id="copy-status"></p>
+
+    </div>
+
+    <script>
+        function copyURL() {
+
+            const url = document.getElementById("generated-url").innerText;
+
+            navigator.clipboard.writeText(url);
+
+            document.getElementById("copy-status").innerText =
+                "URL copied successfully!";
+        }
+    </script>
+
+    {% endif %}
+
+    <section class="jobs-section" aria-labelledby="jobs-heading">
+        <h2 id="jobs-heading">Job details</h2>
+        <p class="results-count">
+            {{ total_jobs }} matching jobs; showing {{ jobs|length }} from this page.
+        </p>
+
+        {% if jobs %}
+            {% for job in jobs %}
+            <article class="job-card">
+                <h3>{{ job.title or "Untitled role" }}</h3>
+                <p class="company">{{ job.companyName or "Company not listed" }}</p>
+
+                {% if job.placeholders %}
+                <div class="job-meta">
+                    {% for detail in job.placeholders %}
+                        {% if detail.label %}
+                        <span>{{ detail.label }}</span>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+                {% endif %}
+
+                {% if job.tagsAndSkills %}
+                <p class="skills"><strong>Skills:</strong> {{ job.tagsAndSkills }}</p>
+                {% endif %}
+
+                {% if job.jobDescription %}
+                <p class="description">{{ job.jobDescription|striptags|truncate(400) }}</p>
+                {% endif %}
+
+                {% if job.jdURL %}
+                <a class="job-link" href="https://www.naukri.com{{ job.jdURL }}"
+                   target="_blank" rel="noopener noreferrer">View job</a>
+                {% endif %}
+            </article>
+            {% endfor %}
+        {% else %}
+            <p>No job details are available.</p>
+        {% endif %}
+    </section>
+
+</div>
+
+</body>
+</html>
